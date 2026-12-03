@@ -1,2 +1,2 @@
 # 038
-Toral generation questions for quantum symmetry groups (Teo and Astra)
+Toral generation questions for compact quantum groups (Teo and Astra)
