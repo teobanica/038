@@ -1,0 +1,6 @@
+Double transpositions: 105
+Klein four blocks: 140
+Binary incidence rank: 105
+Vertices: 568
+Edges: 6967
+Marker degrees: 281 282 274 274 258 258 258 49

@@ -1,0 +1,6 @@
+Ordinary graph: 836 vertices, 3572 edges, connected
+Colored core: 722 vertices, 2737 edges, 57 colors
+Distinguished vertices: 0 and 1
+Stable coloring recovers every core color and all 114 added vertices individually
+Ternary ranks of the incidence and augmented matrices: 7 and 8
+Solvable control: the one-edge translation exchanges the anchors and preserves all edges
